@@ -1,0 +1,65 @@
+.auth-wrapper {
+  background: linear-gradient(to bottom right, #fffbea, #ffe066);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.auth-card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-radius: 2rem;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  max-width: 1100px;
+  width: 100%;
+}
+
+.auth-left {
+  background-color: #fff3cd;
+  padding: 3rem;
+  text-align: center;
+}
+
+.auth-left h1 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.auth-right {
+  padding: 3rem;
+  flex: 1;
+}
+
+/* On wider screens, display side-by-side */
+@media (min-width: 992px) {
+  .auth-card {
+    flex-direction: row;
+  }
+
+  .auth-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .auth-right {
+    flex: 1;
+  }
+}
+
+/* On mobile, stack sections */
+@media (max-width: 768px) {
+  .auth-left,
+  .auth-right {
+    padding: 2rem 1.5rem;
+  }
+
+  .auth-left {
+    background-color: transparent;
+  }
+}

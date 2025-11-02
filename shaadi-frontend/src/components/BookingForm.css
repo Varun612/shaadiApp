@@ -1,0 +1,42 @@
+/* src/components/BookingForm.css */
+ .full-width: {
+/*  width: 100%;*/
+  padding: 2rem;
+  width: 75%; !impportant;
+    align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: absolute;
+    left: 12%;
+}
+.modalDiv {
+  
+}
+@media (max-width: 767px) {
+ 
+  .container {
+    padding: 10px;
+    width:100%;
+  }
+
+  .form-label {
+    font-size: 14px;
+  }
+
+  .form-control {
+    font-size: 14px;
+  }
+
+  .button {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .container {
+    padding: 20px;
+    width:100%;
+  }
+
+}

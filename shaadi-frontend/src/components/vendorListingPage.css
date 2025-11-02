@@ -1,0 +1,20 @@
+/* src/components/vendorListingPage.css */
+
+.vendor-category-page {
+  background-color: #fff8e7;
+}
+
+.category-card {
+  transition: transform 0.3s ease-in-out;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+}
+
+.category-img {
+  height: 180px;
+  object-fit: cover;
+}

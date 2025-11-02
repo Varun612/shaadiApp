@@ -1,0 +1,60 @@
+/* Global Colors */
+:root {
+  --primary-color: #f7b500; /* ShaadiFoods Yellow */
+  --secondary-color: #fffbe6; /* Light Cream Background */
+  --hero-background: #fff9db; /* Light Hero Background */
+  --text-dark: #333333;
+  --text-muted: #6c757d;
+  --white: #ffffff;
+}
+
+/* Global Font Weights */
+.font-bold {
+  font-weight: bold;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.font-light {
+  font-weight: 300;
+}
+
+/* Global Button Styling */
+.btn-warning-custom {
+  background-color: var(--primary-color);
+  border: none;
+  color: var(--white);
+}
+
+.btn-outline-warning-custom {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+/* Global Headings */
+.heading-primary {
+  color: var(--primary-color);
+  font-weight: bold;
+}
+.heading-white {
+  color: var(--white);
+  font-weight: bold;
+}
+
+.heading-muted {
+  color: var(--text-muted);
+}
+
+/* Background Utilities */
+.bg-primary-custom {
+  background-color: var(--primary-color);
+}
+.bg-muted-custom {
+  background-color: var(--text-muted);
+}
+
+.bg-hero-custom {
+  background-color: var(--hero-background);
+}
